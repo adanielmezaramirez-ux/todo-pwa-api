@@ -1,5 +1,5 @@
 // api/index.js
 import "dotenv/config";
-import app from "../src/app.js";
+import app from "../src/server.js";
 
-export default app; // Express como handler para Vercel
+export default app;
