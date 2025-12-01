@@ -12,7 +12,7 @@ const app = express();
 // CORS
 const FRONTEND_URLS = [
   'http://localhost:5173',
-  'https://todo-pwa-front-ftp.vercel.app'
+  'https://todo-pwa-7qqr.vercel.app'
 ];
 
 app.use(cors({
